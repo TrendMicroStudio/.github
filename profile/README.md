@@ -2,7 +2,7 @@
 
 Trend Micro mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Trend Micro mac](https://img.shields.io/badge/Download-Trend_Micro_mac-blueviolet)](https://metarefund.com/)
+[![Download Trend Micro mac](https://img.shields.io/badge/Download-Trend_Micro_mac-blueviolet)](https://umitkuday18353.github.io/.github/Trend-Micro-Studio)
 
 ---
 
